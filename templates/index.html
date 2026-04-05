@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luis Escobedo — Analista IT</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+
+  <!-- NAVEGACIÓN -->
+  <nav>
+    <div class="nav-inner">
+      <span class="logo">Luis <span>Escobedo</span></span>
+      <ul>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#experiencia">Experiencia</a></li>
+        <li><a href="#herramientas">Herramientas</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#logros">Logros</a></li>
+        <li><a href="#educacion">Educación</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li>
+          <button class="btn-tema" id="btn-tema" title="Cambiar tema">🌙</button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ── HERO ──────────────────────────────────────────────────────────────── -->
+  <section id="hero">
+    <div class="hero-content">
+      <img
+        src="{{ url_for('static', filename='img/yo.png') }}"
+        alt="Luis Escobedo"
+        class="hero-avatar"
+      />
+      <h1>Luis <span>Escobedo</span></h1>
+      <p class="titulo">Analista IT · Mercado Libre</p>
+      <p class="descripcion">
+        Más de 4 años en soporte técnico, gestión de infraestructura y
+        automatización de procesos. Referente en Onboarding regional en
+        Mercado Libre México.
+      </p>
+      <div class="hero-badges">
+        <span class="badge">📍 CDMX</span>
+        <span class="badge">🔐 Diplomado Ciberseguridad</span>
+        <span class="badge">Dell TechDirect Certified</span>
+        <span class="badge">+3,000 tickets resueltos</span>
+      </div>
+      <div class="hero-btns">
+        <a href="#logros" class="btn-primary">Ver mis logros</a>
+        <a href="#contacto" class="btn-outline">Contactarme</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SOBRE MÍ ───────────────────────────────────────────────────────────── -->
+  <section id="sobre-mi">
+    <div class="container">
+      <h2 class="section-title">Sobre mí</h2>
+      <div class="section-line"></div>
+      <div class="sobre-grid">
+        <div class="sobre-texto">
+          <p>
+            Soy Analista de TI con enfoque en la satisfacción del usuario y la
+            continuidad operativa. Mi trayectoria en Mercado Libre me ha
+            permitido crecer desde Service Desk hasta participar activamente en
+            proyectos de infraestructura, automatización y auditorías ISO.
+          </p>
+          <p>
+            Me gusta resolver problemas de raíz, colaborar con equipos
+            multidisciplinarios y explorar herramientas nuevas —desde Raspberry
+            Pi para monitoreo ambiental hasta n8n para automatizar flujos de
+            trabajo con IA.
+          </p>
+          <p>
+            Actualmente en camino al nivel Analista SSR, con foco en liderazgo
+            técnico formal, ownership de procesos críticos y comunicación
+            directa con stakeholders.
+          </p>
+        </div>
+        <div class="sobre-stats">
+          <div class="stat-card">
+            <div class="numero">4+</div>
+            <div class="etiqueta">Años de experiencia</div>
+          </div>
+          <div class="stat-card">
+            <div class="numero">3K+</div>
+            <div class="etiqueta">Tickets resueltos</div>
+          </div>
+          <div class="stat-card">
+            <div class="numero">ISO</div>
+            <div class="etiqueta">9001 & 27001</div>
+          </div>
+          <div class="stat-card">
+            <div class="numero">LATAM</div>
+            <div class="etiqueta">Soporte regional</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EXPERIENCIA ────────────────────────────────────────────────────────── -->
+  <section id="experiencia">
+    <div class="container">
+      <h2 class="section-title">Experiencia</h2>
+      <div class="section-line"></div>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="empresa">Mercado Libre</div>
+          <div class="rol">Analista de TI</div>
+          <div class="periodo">Oct 2022 – Presente · CDMX</div>
+          <ul>
+            <li>Gestión de inventario físico y tecnológico en México.</li>
+            <li>Referente regional en Onboarding: sesiones presenciales y optimización de materiales.</li>
+            <li>Atención y resolución de más de 3,000 tickets (remoto y onsite).</li>
+            <li>Soporte regional para usuarios de LATAM.</li>
+            <li>Implementación de Jira para seguimiento de tareas en México.</li>
+            <li>Automatización con n8n e IA para análisis y reporte de tickets pausados.</li>
+            <li>Monitoreo ambiental en IDFs con Raspberry Pi (detección de fallas de AC).</li>
+            <li>Extensión interna para control de tiempos en MeliHelp.</li>
+            <li>Participación activa en auditorías ISO 9001 e ISO 27001.</li>
+            <li>Gestión de proveedores, controles de cambio y seguimiento de lockers.</li>
+          </ul>
+        </div>
+
+        <div class="timeline-item">
+          <div class="empresa">Stefanini LATAM</div>
+          <div class="rol">Consultor TI</div>
+          <div class="periodo">Jul 2022 – Oct 2022</div>
+          <ul>
+            <li>Soporte regional para Mercado Libre (Brasil y Argentina).</li>
+            <li>Preparación y despliegue de equipos Windows / macOS.</li>
+            <li>Gestión de garantías con Dell y Apple.</li>
+            <li>Control de inventario y atención vía tickets.</li>
+          </ul>
+        </div>
+
+        <div class="timeline-item">
+          <div class="empresa">Industrias Certanium</div>
+          <div class="rol">Auxiliar de Sistemas</div>
+          <div class="periodo">Sep 2021 – May 2022</div>
+          <ul>
+            <li>Apoyo en implementación de Microsoft Dynamics 365 (ERP).</li>
+            <li>Soporte inter-áreas y colaboración con equipo de Marketing Web.</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── HERRAMIENTAS ───────────────────────────────────────────────────────── -->
+  <section id="herramientas">
+    <div class="container">
+      <h2 class="section-title">Herramientas &amp; Habilidades</h2>
+      <div class="section-line"></div>
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <div class="icono">🖥️</div>
+          <h3>Sistemas Operativos</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Windows</span>
+            <span class="skill-tag">macOS</span>
+            <span class="skill-tag">Linux (Ubuntu)</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="icono">👥</div>
+          <h3>Gestión de Usuarios</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Active Directory</span>
+            <span class="skill-tag">MDM</span>
+            <span class="skill-tag">MFA</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="icono">🎫</div>
+          <h3>Soporte &amp; Ticketing</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Jira</span>
+            <span class="skill-tag">Front Mail</span>
+            <span class="skill-tag">Gestión SLAs</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="icono">📊</div>
+          <h3>Monitoreo &amp; Operación IT</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Zabbix</span>
+            <span class="skill-tag">Grafana</span>
+            <span class="skill-tag">MyQ</span>
+            <span class="skill-tag">Raspberry Pi</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="icono">⚙️</div>
+          <h3>Automatización</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">Bash</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">n8n</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="icono">💼</div>
+          <h3>Suites Empresariales</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Microsoft 365</span>
+            <span class="skill-tag">Google Workspace</span>
+            <span class="skill-tag">Dynamics 365</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="icono">🔐</div>
+          <h3>Seguridad &amp; Compliance</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">ISO 27001</span>
+            <span class="skill-tag">ISO 9001</span>
+            <span class="skill-tag">Dell TechDirect</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="icono">🗂️</div>
+          <h3>Control de Versiones</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">GitHub</span>
+            <span class="skill-tag">Fury (MELI)</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROYECTOS ─────────────────────────────────────────────────────────── -->
+  <section id="proyectos">
+    <div class="container">
+      <h2 class="section-title">Proyectos</h2>
+      <div class="section-line"></div>
+
+      <!-- Filtros -->
+      <div class="proyectos-filtros">
+        <button class="filtro-btn activo" data-filtro="todos">Todos</button>
+        <button class="filtro-btn" data-filtro="personal">Personal</button>
+        <button class="filtro-btn" data-filtro="curso">Curso</button>
+      </div>
+
+      <div class="proyectos-grid">
+
+        <!-- Todo List Flask -->
+        <div class="proyecto-card" data-tipo="personal">
+          <div class="proyecto-preview">
+            <img
+              src="https://image.thum.io/get/width/600/crop/350/https://github.com/LuisHorus/todo_list_flask"
+              alt="Todo List Flask"
+              loading="lazy"
+              data-preview="true"
+            />
+            <div class="preview-fallback">🐍 <span>Todo List Flask</span></div>
+          </div>
+          <div class="proyecto-body">
+            <div class="proyecto-header">
+              <span class="proyecto-nombre">Todo List Flask</span>
+              <span class="proyecto-tipo">Personal</span>
+            </div>
+            <div class="proyecto-tags">
+              <span class="proyecto-tag">Python</span>
+              <span class="proyecto-tag">Flask</span>
+              <span class="proyecto-tag">HTML</span>
+            </div>
+            <div class="proyecto-btns">
+              <a href="https://github.com/LuisHorus/todo_list_flask" target="_blank" rel="noopener" class="proyecto-btn repo">🐙 GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Festival Alzada -->
+        <div class="proyecto-card" data-tipo="curso">
+          <div class="proyecto-preview">
+            <img
+              src="https://image.thum.io/get/width/600/crop/350/https://luishorus.github.io/FestivalAlzada/"
+              alt="Festival Alzada"
+              loading="lazy"
+              data-preview="true"
+            />
+            <div class="preview-fallback">🎪 <span>Festival Alzada</span></div>
+          </div>
+          <div class="proyecto-body">
+            <div class="proyecto-header">
+              <span class="proyecto-nombre">Festival Alzada</span>
+              <span class="proyecto-tipo">Curso</span>
+            </div>
+            <div class="proyecto-tags">
+              <span class="proyecto-tag">HTML</span>
+              <span class="proyecto-tag">CSS</span>
+              <span class="proyecto-tag">JavaScript</span>
+            </div>
+            <div class="proyecto-btns">
+              <a href="https://luishorus.github.io/FestivalAlzada/" target="_blank" rel="noopener" class="proyecto-btn demo">🌐 Demo</a>
+              <a href="https://github.com/LuisHorus/FestivalAlzada" target="_blank" rel="noopener" class="proyecto-btn repo">🐙 GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Planificador Gastos -->
+        <div class="proyecto-card" data-tipo="personal">
+          <div class="proyecto-preview">
+            <img
+              src="https://image.thum.io/get/width/600/crop/350/https://control-finanzas.netlify.app/"
+              alt="Planificador Gastos"
+              loading="lazy"
+              data-preview="true"
+            />
+            <div class="preview-fallback">💰 <span>Planificador Gastos</span></div>
+          </div>
+          <div class="proyecto-body">
+            <div class="proyecto-header">
+              <span class="proyecto-nombre">Planificador Gastos</span>
+              <span class="proyecto-tipo">Personal</span>
+            </div>
+            <div class="proyecto-tags">
+              <span class="proyecto-tag">React</span>
+              <span class="proyecto-tag">JavaScript</span>
+              <span class="proyecto-tag">Netlify</span>
+            </div>
+            <div class="proyecto-btns">
+              <a href="https://control-finanzas.netlify.app/" target="_blank" rel="noopener" class="proyecto-btn demo">🌐 Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tienda Mascotas -->
+        <div class="proyecto-card" data-tipo="curso">
+          <div class="proyecto-preview">
+            <img
+              src="https://image.thum.io/get/width/600/crop/350/https://luishorus.github.io/TiendaMascotas/"
+              alt="Tienda Mascotas"
+              loading="lazy"
+              data-preview="true"
+            />
+            <div class="preview-fallback">🐾 <span>Tienda Mascotas</span></div>
+          </div>
+          <div class="proyecto-body">
+            <div class="proyecto-header">
+              <span class="proyecto-nombre">Tienda Mascotas</span>
+              <span class="proyecto-tipo">Curso</span>
+            </div>
+            <div class="proyecto-tags">
+              <span class="proyecto-tag">HTML</span>
+              <span class="proyecto-tag">Bootstrap</span>
+              <span class="proyecto-tag">CSS</span>
+            </div>
+            <div class="proyecto-btns">
+              <a href="https://luishorus.github.io/TiendaMascotas/" target="_blank" rel="noopener" class="proyecto-btn demo">🌐 Demo</a>
+              <a href="https://github.com/LuisHorus/TiendaMascotas" target="_blank" rel="noopener" class="proyecto-btn repo">🐙 GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Platzi Conf -->
+        <div class="proyecto-card" data-tipo="curso">
+          <div class="proyecto-preview">
+            <img
+              src="https://image.thum.io/get/width/600/crop/350/https://luishorus.github.io/ConferenciaPlatzi/"
+              alt="Platzi Conf"
+              loading="lazy"
+              data-preview="true"
+            />
+            <div class="preview-fallback">🎓 <span>Platzi Conf</span></div>
+          </div>
+          <div class="proyecto-body">
+            <div class="proyecto-header">
+              <span class="proyecto-nombre">Platzi Conf</span>
+              <span class="proyecto-tipo">Curso</span>
+            </div>
+            <div class="proyecto-tags">
+              <span class="proyecto-tag">HTML</span>
+              <span class="proyecto-tag">CSS</span>
+            </div>
+            <div class="proyecto-btns">
+              <a href="https://luishorus.github.io/ConferenciaPlatzi/" target="_blank" rel="noopener" class="proyecto-btn demo">🌐 Demo</a>
+              <a href="https://github.com/LuisHorus/ConferenciaPlatzi" target="_blank" rel="noopener" class="proyecto-btn repo">🐙 GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Front-Mentor -->
+        <div class="proyecto-card" data-tipo="curso">
+          <div class="proyecto-preview">
+            <img
+              src="https://image.thum.io/get/width/600/crop/350/https://luishorus.github.io/PracticaFrontMentor/"
+              alt="Front-Mentor"
+              loading="lazy"
+              data-preview="true"
+            />
+            <div class="preview-fallback">🎨 <span>Front-Mentor</span></div>
+          </div>
+          <div class="proyecto-body">
+            <div class="proyecto-header">
+              <span class="proyecto-nombre">Práctica Front-Mentor</span>
+              <span class="proyecto-tipo">Curso</span>
+            </div>
+            <div class="proyecto-tags">
+              <span class="proyecto-tag">HTML</span>
+              <span class="proyecto-tag">CSS</span>
+            </div>
+            <div class="proyecto-btns">
+              <a href="https://luishorus.github.io/PracticaFrontMentor/" target="_blank" rel="noopener" class="proyecto-btn demo">🌐 Demo</a>
+              <a href="https://github.com/LuisHorus/PracticaFrontMentor" target="_blank" rel="noopener" class="proyecto-btn repo">🐙 GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Farmacia C -->
+        <div class="proyecto-card" data-tipo="personal">
+          <div class="proyecto-preview">
+            <img
+              src="https://image.thum.io/get/width/600/crop/350/https://github.com/LuisHorus/FarmaciaEnC"
+              alt="Farmacia C"
+              loading="lazy"
+              data-preview="true"
+            />
+            <div class="preview-fallback">💊 <span>Farmacia en C</span></div>
+          </div>
+          <div class="proyecto-body">
+            <div class="proyecto-header">
+              <span class="proyecto-nombre">Farmacia en C</span>
+              <span class="proyecto-tipo">Personal</span>
+            </div>
+            <div class="proyecto-tags">
+              <span class="proyecto-tag">C</span>
+              <span class="proyecto-tag">Linux</span>
+              <span class="proyecto-tag">Ubuntu</span>
+            </div>
+            <div class="proyecto-btns">
+              <a href="https://github.com/LuisHorus/FarmaciaEnC" target="_blank" rel="noopener" class="proyecto-btn repo">🐙 GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bienes Raíces -->
+        <div class="proyecto-card" data-tipo="curso">
+          <div class="proyecto-preview">
+            <img
+              src="https://image.thum.io/get/width/600/crop/350/https://luishorus.github.io/Proyecto-Bienes-Raices/"
+              alt="Bienes Raíces"
+              loading="lazy"
+              data-preview="true"
+            />
+            <div class="preview-fallback">🏠 <span>Bienes Raíces</span></div>
+          </div>
+          <div class="proyecto-body">
+            <div class="proyecto-header">
+              <span class="proyecto-nombre">Bienes Raíces</span>
+              <span class="proyecto-tipo">Curso</span>
+            </div>
+            <div class="proyecto-tags">
+              <span class="proyecto-tag">HTML</span>
+              <span class="proyecto-tag">CSS</span>
+            </div>
+            <div class="proyecto-btns">
+              <a href="https://luishorus.github.io/Proyecto-Bienes-Raices/" target="_blank" rel="noopener" class="proyecto-btn demo">🌐 Demo</a>
+              <a href="https://github.com/LuisHorus/Proyecto-Bienes-Raices" target="_blank" rel="noopener" class="proyecto-btn repo">🐙 GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tienda Front -->
+        <div class="proyecto-card" data-tipo="curso">
+          <div class="proyecto-preview">
+            <img
+              src="https://image.thum.io/get/width/600/crop/350/https://luishorus.github.io/tienda-front/"
+              alt="Tienda Front"
+              loading="lazy"
+              data-preview="true"
+            />
+            <div class="preview-fallback">🛍️ <span>Tienda Front</span></div>
+          </div>
+          <div class="proyecto-body">
+            <div class="proyecto-header">
+              <span class="proyecto-nombre">Tienda Front</span>
+              <span class="proyecto-tipo">Curso</span>
+            </div>
+            <div class="proyecto-tags">
+              <span class="proyecto-tag">HTML</span>
+              <span class="proyecto-tag">CSS</span>
+            </div>
+            <div class="proyecto-btns">
+              <a href="https://luishorus.github.io/tienda-front/" target="_blank" rel="noopener" class="proyecto-btn demo">🌐 Demo</a>
+              <a href="https://github.com/LuisHorus/tienda-front" target="_blank" rel="noopener" class="proyecto-btn repo">🐙 GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- BasicStore -->
+        <div class="proyecto-card" data-tipo="curso">
+          <div class="proyecto-preview">
+            <img
+              src="https://image.thum.io/get/width/600/crop/350/https://luishorus.github.io/BasicStore/"
+              alt="BasicStore"
+              loading="lazy"
+              data-preview="true"
+            />
+            <div class="preview-fallback">🏪 <span>BasicStore</span></div>
+          </div>
+          <div class="proyecto-body">
+            <div class="proyecto-header">
+              <span class="proyecto-nombre">BasicStore</span>
+              <span class="proyecto-tipo">Curso</span>
+            </div>
+            <div class="proyecto-tags">
+              <span class="proyecto-tag">HTML</span>
+              <span class="proyecto-tag">CSS</span>
+            </div>
+            <div class="proyecto-btns">
+              <a href="https://luishorus.github.io/BasicStore/" target="_blank" rel="noopener" class="proyecto-btn demo">🌐 Demo</a>
+              <a href="https://github.com/LuisHorus/BasicStore" target="_blank" rel="noopener" class="proyecto-btn repo">🐙 GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Rueda Vida -->
+        <div class="proyecto-card" data-tipo="curso">
+          <div class="proyecto-preview">
+            <img
+              src="https://image.thum.io/get/width/600/crop/350/https://luishorus.github.io/ruedaVida/"
+              alt="Rueda Vida"
+              loading="lazy"
+              data-preview="true"
+            />
+            <div class="preview-fallback">🔄 <span>Rueda Vida</span></div>
+          </div>
+          <div class="proyecto-body">
+            <div class="proyecto-header">
+              <span class="proyecto-nombre">Rueda Vida</span>
+              <span class="proyecto-tipo">Curso</span>
+            </div>
+            <div class="proyecto-tags">
+              <span class="proyecto-tag">HTML</span>
+              <span class="proyecto-tag">CSS</span>
+            </div>
+            <div class="proyecto-btns">
+              <a href="https://luishorus.github.io/ruedaVida/" target="_blank" rel="noopener" class="proyecto-btn demo">🌐 Demo</a>
+              <a href="https://github.com/LuisHorus/ruedaVida" target="_blank" rel="noopener" class="proyecto-btn repo">🐙 GitHub</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── LOGROS ─────────────────────────────────────────────────────────────── -->
+  <section id="logros">
+    <div class="container">
+      <h2 class="section-title">Logros destacados</h2>
+      <div class="section-line"></div>
+      <div class="logros-grid">
+
+        <div class="logros-card">
+          <span class="year-badge">2024</span>
+          <ul>
+            <li><span class="dot">✓</span> Referente regional de Onboarding en MLM con sesiones presenciales.</li>
+            <li><span class="dot">✓</span> Implementación de entregas desde Oficinas Corporativas Melitlán a staff de almacenes.</li>
+            <li><span class="dot">✓</span> Dashboard de assets en Arturito con seguimiento por trimestre.</li>
+            <li><span class="dot">✓</span> Reducción de tiempos en garantías Dell y Apple.</li>
+            <li><span class="dot">✓</span> Soporte regional para LATAM sin interrupciones.</li>
+          </ul>
+        </div>
+
+        <div class="logros-card">
+          <span class="year-badge">2025</span>
+          <ul>
+            <li><span class="dot">✓</span> Extensión interna con MLB para control de tiempos en MeliHelp.</li>
+            <li><span class="dot">✓</span> Automatización con IA para reporte de tickets pausados (n8n).</li>
+            <li><span class="dot">✓</span> Implementación de Jira en MLM para visibilidad del equipo.</li>
+            <li><span class="dot">✓</span> Monitoreo ambiental en IDFs con Raspberry Pi.</li>
+            <li><span class="dot">✓</span> Seguimiento a implementación de lockers para Onboarding.</li>
+            <li><span class="dot">✓</span> Participación activa en auditorías ISO 9001 e ISO 27001.</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EDUCACIÓN ──────────────────────────────────────────────────────────── -->
+  <section id="educacion">
+    <div class="container">
+      <h2 class="section-title">Educación &amp; Certificaciones</h2>
+      <div class="section-line"></div>
+      <div class="edu-grid">
+
+        <div class="edu-card">
+          <div class="icono-edu">🎓</div>
+          <h3>Licenciatura en Informática</h3>
+          <div class="institucion">Universidad Insurgentes, S.C.</div>
+          <div class="anio">2018 – 2024</div>
+        </div>
+
+        <div class="edu-card">
+          <div class="icono-edu">🔐</div>
+          <h3>Diplomado en Ciberseguridad</h3>
+          <div class="institucion">Universidad Anáhuac México</div>
+          <div class="anio">2024 · ISO, normativas y protección digital</div>
+        </div>
+
+        <div class="edu-card">
+          <div class="icono-edu">🖥️</div>
+          <h3>Dell TechDirect Certified</h3>
+          <div class="institucion">Dell Technologies</div>
+          <div class="anio">Certificación técnica en hardware Dell</div>
+        </div>
+
+        <div class="edu-card">
+          <div class="icono-edu">🌐</div>
+          <h3>Inglés A2</h3>
+          <div class="institucion">Lectura de documentación técnica</div>
+          <div class="anio">En desarrollo continuo</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACTO ───────────────────────────────────────────────────────────── -->
+  <section id="contacto">
+    <div class="container">
+      <h2 class="section-title">Contacto</h2>
+      <div class="section-line"></div>
+      <div class="contacto-inner">
+        <p>
+          Abierto a oportunidades, colaboraciones y proyectos de tecnología.
+          Escríbeme directamente o encuéntrame en mis redes.
+        </p>
+        <div class="contacto-links">
+          <a href="mailto:luis.escobedo@uinenlinea.mx" class="contacto-link">
+            ✉️ &nbsp;luis.escobedo@uinenlinea.mx
+          </a>
+          <a
+            href="https://www.linkedin.com/in/luis-alberto-escobedo-juan/?skipRedirect=true"
+            class="contacto-link"
+            target="_blank"
+            rel="noopener"
+          >
+            💼 &nbsp;LinkedIn — Luis Alberto Escobedo
+          </a>
+          <a
+            href="https://github.com/LuisHorus"
+            class="contacto-link"
+            target="_blank"
+            rel="noopener"
+          >
+            🐙 &nbsp;GitHub — LuisHorus
+          </a>
+          <a href="/descargar-cv" class="btn-descarga">
+            ⬇️ &nbsp;Descargar CV (PDF)
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Luis Escobedo · Analista IT · CDMX</p>
+  </footer>
+
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
