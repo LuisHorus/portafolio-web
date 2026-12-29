@@ -1,3 +1,3 @@
-# OWASP A06: versiones fijas para evitar actualizaciones con vulnerabilidades
+# Dependencias directas. Revisar avisos de seguridad antes de actualizar.
 flask==3.1.3
 gunicorn==23.0.0
