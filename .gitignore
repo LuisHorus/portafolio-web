@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+.DS_Store
+.venv314/
+static/img/sabias_que.jpg

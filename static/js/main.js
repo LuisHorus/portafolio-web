@@ -1,8 +1,7 @@
-// ── Manejo seguro de errores en imágenes de preview (OWASP A05 — sin inline handlers) ──
+// Si la vista previa falla, se conserva la etiqueta de respaldo.
 document.querySelectorAll("img[data-preview]").forEach((img) => {
-  img.addEventListener("error", function () {
-    this.style.display = "none";
-  });
+  img.addEventListener("error", () => img.remove());
+  if (img.complete && !img.naturalWidth) img.remove();
 });
 
 // ── Dark / Light mode ─────────────────────────────────────────────────────────
@@ -12,14 +11,14 @@ const body    = document.body;
 // Recordar preferencia del usuario
 if (localStorage.getItem("tema") === "light") {
   body.classList.add("light");
-  btnTema.textContent = "☀️";
+  btnTema.textContent = "☾";
 } else {
-  btnTema.textContent = "🌙";
+  btnTema.textContent = "☼";
 }
 
 btnTema.addEventListener("click", () => {
   const esLight = body.classList.toggle("light");
-  btnTema.textContent = esLight ? "☀️" : "🌙";
+  btnTema.textContent = esLight ? "☾" : "☼";
   localStorage.setItem("tema", esLight ? "light" : "dark");
 });
 
@@ -51,21 +50,18 @@ window.addEventListener("scroll", () => {
   });
 });
 
-// ── Fade-in al hacer scroll ────────────────────────────────────────────────────
-const style = document.createElement("style");
-style.textContent = `.visible { opacity: 1 !important; transform: translateY(0) !important; }`;
-document.head.appendChild(style);
-
-const observer = new IntersectionObserver(
-  (entries) => entries.forEach((e) => { if (e.isIntersecting) e.target.classList.add("visible"); }),
-  { threshold: 0.1 }
-);
-
-document.querySelectorAll(
-  ".skill-card, .timeline-item, .logros-card, .edu-card, .stat-card"
-).forEach((el) => {
-  el.style.opacity    = "0";
-  el.style.transform  = "translateY(18px)";
-  el.style.transition = "opacity 0.45s ease, transform 0.45s ease";
-  observer.observe(el);
+const menu = document.getElementById("menu");
+function toggleMenu(open) {
+  menu.setAttribute("aria-expanded", String(open));
+  menu.textContent = open ? "Cerrar" : "Menú";
+}
+menu.addEventListener("click", () => toggleMenu(menu.getAttribute("aria-expanded") !== "true"));
+document.addEventListener("click", event => {
+  if (!menu.contains(event.target)) toggleMenu(false);
+});
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape" && menu.getAttribute("aria-expanded") === "true") {
+    toggleMenu(false);
+    menu.focus();
+  }
 });
